@@ -16,11 +16,17 @@ type in herokupoke as the app. Then press deploy branch under manual deploy.
 **Configuration:**
 
 Click Settings, and under Config Variables click Reveal Config Vars.
+
 Then fill in the following fields
+
 key: USERNAME, value: {YOUR FAKE POKEMON ACCOUNTS USERNAME}
+
 key: PASSWORD, value: {YOUR FAKE POKEMON ACCOUNTS PASSWORD}
+
 key: AUTH, value: "google" if you used a gmail account, "ptc" otherwise
-key: LOCATIOn, value: {FULL ADDRESS OF PLACE TO MAP}
+
+key: LOCATION, value: {FULL ADDRESS OF PLACE TO MAP}
+
 
 Next, get a google maps key:
 
