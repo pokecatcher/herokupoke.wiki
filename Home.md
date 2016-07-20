@@ -48,7 +48,7 @@ IF SOMETHING ISNT WORKING, GO BACK AND CHECK ALL YOUR CONFIG SETTINGS
 
 **MANAGEMENT:**
 
-Download nezumi for your iphone/android and log into your heroku account. There are only 2 things to worry about here.
+Download nezumi for your iphone/android and log into your heroku account. There are only 2 or 3 things to worry about here.
 
 Under CONFIG, you can change and of the config settings you set earlier. Here you can use a new fake account and most importantly change the current location of the map.
 
@@ -58,3 +58,5 @@ To stop the app, under process types it should say web, 1. tap that, then scale,
 
 To start the app press + in the lower right, and enter web.
 You're going to want to stop it whenever you're not using it, so you stay within the 550hr/month quota. If you want to leave it running 24/7, you can add a credit card on heroku and they'll bump you up to 1000hrs/month
+
+Under LOGS, you can see if what the app is currently doing. If it's working, the logs should be filled with "Searching for pokemon" and "completed %". If the Pokemon go servers couldn't be reached, you'll see messages about retrying and errors. Stop and start the app to try to connect again.
