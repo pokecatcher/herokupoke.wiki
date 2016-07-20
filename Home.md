@@ -1,7 +1,7 @@
 **Setup:**
 
 Create a heroku account at www.heroku.com
-The account is free, and can run 550 hrs/month (you can raise this to 1000hrs if you add a credit card #, they wont charge you anything though if you follow these instruction)
+The account is free, and can run 550 hrs/month of your app
 
 Create a new pokemongo account and get through the tutorial + catch your starter
 (I do this through an android emulator called bluestacks, so they don't have the fake account tied to my mobile device)
