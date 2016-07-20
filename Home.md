@@ -44,6 +44,8 @@ Go to heroku config and set GMAPS_KEY = YOUR_KEY_HERE
 
 You should now be able to see your app at: APPNAME.heroku.com
 
+IF SOMETHING ISNT WORKING, GO BACK AND CHECK ALL YOUR CONFIG SETTINGS
+
 **MANAGEMENT:**
 
 Download nezumi for your iphone/android and log into your heroku account. There are only 2 things to worry about here.
