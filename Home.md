@@ -1,4 +1,5 @@
 **Setup:**
+
 Create a heroku account at www.heroku.com
 The account is free, and can run 550 hrs/month (you can raise this to 1000hrs if you add a credit card #, they wont charge you anything though if you follow these instruction)
 
@@ -8,10 +9,12 @@ Create a new pokemongo account and get through the tutorial + catch your starter
 Create a new github account and login. Go to https://github.com/pokecatcher/herokupoke and press fork in the top right.
 
 **Deployment:**
+
 On heroku, create a new app and under deploy/deployment method, select github. Sign into your github account, and 
 type in herokupoke as the app. Then press deploy branch under manual deploy.
 
 **Configuration:**
+
 Click Settings, and under Config Variables click Reveal Config Vars.
 Then fill in the following fields
 key: USERNAME, value: {YOUR FAKE POKEMON ACCOUNTS USERNAME}
@@ -29,6 +32,7 @@ Copy the API key that appears.
 Go to heroku config and set GMAPS_KEY = YOUR_KEY_HERE
 
 **MANAGEMENT:**
+
 Download nezumi for your iphone/android and log into your heroku account. There are only 2 things to worry about here.
 Under CONFIG, you can change and of the config settings you set earlier. Here you can use a new fake account and most importantly change the current location of the map.
 Under PS, you can start and stop the app. 
